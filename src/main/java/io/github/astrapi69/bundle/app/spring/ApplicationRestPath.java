@@ -1,6 +1,6 @@
 package io.github.astrapi69.bundle.app.spring;
 
-import io.github.astrapi69.bundlemanagement.enums.AppRestPath;
+import io.github.astrapi69.bundle.app.enumtype.AppRestPath;
 import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;

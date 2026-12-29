@@ -5,7 +5,7 @@ import java.util.Locale;
 
 import javax.swing.*;
 
-import io.github.astrapi69.bundlemanagement.viewmodel.LanguageLocale;
+import io.github.astrapi69.bundle.app.viewmodel.LanguageLocale;
 import io.github.astrapi69.check.Check;
 import io.github.astrapi69.model.BaseModel;
 import io.github.astrapi69.model.api.IModel;

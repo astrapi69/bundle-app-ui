@@ -1,6 +1,6 @@
 package io.github.astrapi69.bundle.app.table.model;
 
-import io.github.astrapi69.bundlemanagement.viewmodel.BundleApplication;
+import io.github.astrapi69.bundle.app.viewmodel.BundleApplication;
 import io.github.astrapi69.swing.table.model.TableColumnsModel;
 import io.github.astrapi69.swing.table.model.triple.TripleTableModel;
 

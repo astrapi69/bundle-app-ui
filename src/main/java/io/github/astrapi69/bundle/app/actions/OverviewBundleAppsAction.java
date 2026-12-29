@@ -10,7 +10,7 @@ import javax.swing.*;
 import io.github.astrapi69.bundle.app.BundleManagementApplicationFrame;
 import io.github.astrapi69.bundle.app.panels.dashboard.mainapp.MainDashboardPanel;
 import io.github.astrapi69.bundle.app.spring.rest.BundleApplicationsRestClient;
-import io.github.astrapi69.bundlemanagement.viewmodel.BundleApplication;
+import io.github.astrapi69.bundle.app.viewmodel.BundleApplication;
 import io.github.astrapi69.collection.list.ListFactory;
 import io.github.astrapi69.model.PropertyModel;
 import lombok.extern.java.Log;
