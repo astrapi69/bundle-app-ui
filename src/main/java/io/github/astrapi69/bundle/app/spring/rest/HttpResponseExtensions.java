@@ -1,16 +1,14 @@
 package io.github.astrapi69.bundle.app.spring.rest;
 
-import java.io.BufferedReader;
 import java.io.IOException;
-import java.io.InputStreamReader;
-import java.io.UnsupportedEncodingException;
+import java.nio.charset.StandardCharsets;
 import java.util.List;
 
-import org.apache.commons.io.IOUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.http.HttpResponse;
 import org.apache.http.client.methods.HttpPost;
 import org.apache.http.entity.StringEntity;
+import org.apache.http.util.EntityUtils;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 
@@ -25,9 +23,7 @@ public final class HttpResponseExtensions
 
 	public static <T> T readEntity(HttpResponse response, final Class<T> clazz) throws IOException
 	{
-		BufferedReader rd = new BufferedReader(
-			new InputStreamReader(response.getEntity().getContent()));
-		String json = IOUtils.toString(rd);
+		String json = readJson(response);
 		T object = null;
 		if (StringUtils.isNotEmpty(json))
 		{
@@ -40,9 +36,7 @@ public final class HttpResponseExtensions
 	public static <T> List<T> readListEntity(HttpResponse response, final Class<T> clazz)
 		throws IOException
 	{
-		BufferedReader rd = new BufferedReader(
-			new InputStreamReader(response.getEntity().getContent()));
-		String json = IOUtils.toString(rd);
+		String json = readJson(response);
 		List<T> object = null;
 		if (StringUtils.isNotEmpty(json))
 		{
@@ -51,17 +45,25 @@ public final class HttpResponseExtensions
 		return object;
 	}
 
-	public static <T> StringEntity getStringEntity(T object)
-		throws JsonProcessingException, UnsupportedEncodingException
+	/**
+	 * Reads the JSON of an answer. It is UTF-8 (RFC 8259, section 8.1) unless the answer names
+	 * another charset, and never the charset of this computer
+	 */
+	private static String readJson(HttpResponse response) throws IOException
+	{
+		return EntityUtils.toString(response.getEntity(), StandardCharsets.UTF_8);
+	}
+
+	public static <T> StringEntity getStringEntity(T object) throws JsonProcessingException
 	{
 		String jsonString = ObjectToJsonExtensions.toJson(object);
-		StringEntity input = new StringEntity(jsonString);
+		StringEntity input = new StringEntity(jsonString, StandardCharsets.UTF_8);
 		input.setContentType("application/json");
 		return input;
 	}
 
 	public static <T> HttpPost newHttpPost(String url, T stringEntityObject)
-		throws UnsupportedEncodingException, JsonProcessingException
+		throws JsonProcessingException
 	{
 		HttpPost post = new HttpPost(url);
 		StringEntity input = HttpResponseExtensions.getStringEntity(stringEntityObject);

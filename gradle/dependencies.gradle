@@ -30,7 +30,6 @@ dependencies {
     implementation libs.jobj.core
     implementation libs.file.worker
     implementation libs.comparator.extensions
-    implementation libs.commons.io
     implementation libs.commons.lang3
     implementation libs.httpclient
     implementation libs.httpmime
