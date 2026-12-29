@@ -12,6 +12,7 @@ import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 import org.junit.jupiter.params.provider.ValueSource;
 
 import com.sun.net.httpserver.HttpServer;
@@ -28,6 +29,9 @@ class GenericRestClientTest
 
 	private String received;
 
+	/** What the server answers; what it received while this is null */
+	private String answer;
+
 	@BeforeEach
 	void startTheServer() throws IOException
 	{
@@ -36,8 +40,9 @@ class GenericRestClientTest
 			byte[] body = exchange.getRequestBody().readAllBytes();
 			received = new String(body, StandardCharsets.UTF_8);
 			exchange.getResponseHeaders().add("Content-Type", "application/json");
-			exchange.sendResponseHeaders(200, body.length);
-			exchange.getResponseBody().write(body);
+			byte[] response = answer == null ? body : answer.getBytes(StandardCharsets.UTF_8);
+			exchange.sendResponseHeaders(200, response.length);
+			exchange.getResponseBody().write(response);
 			exchange.close();
 		});
 		server.start();
@@ -59,6 +64,21 @@ class GenericRestClientTest
 
 		assertTrue(received.contains("\"" + name + "\""), "the server received " + received);
 		assertEquals(name, saved.getName());
+	}
+
+	@ParameterizedTest(name = "{0}")
+	@CsvSource(delimiter = '|', textBlock = """
+		nothing | []                             | 0
+		one     | [{"name":"one"}]               | 1
+		two     | [{"name":"one"},{"name":"two"}] | 2
+		""")
+	@DisplayName("every application of the answer is found")
+	void findAll_readsTheWholeAnswer(final String found, final String json, final int count)
+		throws IOException
+	{
+		answer = json;
+
+		assertEquals(count, clientOfTheServer().findAll().size());
 	}
 
 	private GenericRestClient<BundleApplication> clientOfTheServer()
