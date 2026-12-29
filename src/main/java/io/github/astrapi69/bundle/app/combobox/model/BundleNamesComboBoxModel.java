@@ -3,7 +3,7 @@ package io.github.astrapi69.bundle.app.combobox.model;
 import java.util.Set;
 
 import io.github.astrapi69.bundle.app.BundleManagementApplicationFrame;
-import io.github.astrapi69.bundlemanagement.viewmodel.BundleName;
+import io.github.astrapi69.bundle.app.viewmodel.BundleName;
 import io.github.astrapi69.swing.combobox.model.AbstractComboBoxModel;
 
 public class BundleNamesComboBoxModel extends AbstractComboBoxModel<BundleName>

@@ -1,6 +1,6 @@
 package io.github.astrapi69.bundle.app.table.model;
 
-import io.github.astrapi69.bundlemanagement.viewmodel.LanguageLocale;
+import io.github.astrapi69.bundle.app.viewmodel.LanguageLocale;
 import io.github.astrapi69.swing.table.model.TableColumnsModel;
 import io.github.astrapi69.swing.table.model.properties.KeyValueTableModel;
 

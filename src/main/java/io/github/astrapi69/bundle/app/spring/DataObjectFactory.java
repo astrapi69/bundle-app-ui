@@ -8,9 +8,9 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 
-import io.github.astrapi69.bundlemanagement.viewmodel.Country;
-import io.github.astrapi69.bundlemanagement.viewmodel.Language;
-import io.github.astrapi69.bundlemanagement.viewmodel.LanguageLocale;
+import io.github.astrapi69.bundle.app.viewmodel.Country;
+import io.github.astrapi69.bundle.app.viewmodel.Language;
+import io.github.astrapi69.bundle.app.viewmodel.LanguageLocale;
 import io.github.astrapi69.collection.list.ListFactory;
 import io.github.astrapi69.resourcebundle.locale.LocaleExtensions;
 import io.github.astrapi69.resourcebundle.locale.LocaleResolver;

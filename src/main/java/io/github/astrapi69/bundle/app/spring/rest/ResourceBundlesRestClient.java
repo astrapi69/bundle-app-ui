@@ -13,13 +13,13 @@ import org.apache.http.client.methods.HttpGet;
 import org.apache.http.client.methods.HttpPost;
 import org.springframework.stereotype.Component;
 
+import io.github.astrapi69.bundle.app.enumtype.ActionRestPath;
+import io.github.astrapi69.bundle.app.enumtype.AppRestPath;
 import io.github.astrapi69.bundle.app.spring.ApplicationRestPath;
-import io.github.astrapi69.bundlemanagement.enums.ActionRestPath;
-import io.github.astrapi69.bundlemanagement.enums.AppRestPath;
-import io.github.astrapi69.bundlemanagement.viewmodel.BundleApplication;
-import io.github.astrapi69.bundlemanagement.viewmodel.BundleName;
-import io.github.astrapi69.bundlemanagement.viewmodel.ImprortableBundleName;
-import io.github.astrapi69.bundlemanagement.viewmodel.Resourcebundle;
+import io.github.astrapi69.bundle.app.viewmodel.BundleApplication;
+import io.github.astrapi69.bundle.app.viewmodel.BundleName;
+import io.github.astrapi69.bundle.app.viewmodel.ImprortableBundleName;
+import io.github.astrapi69.bundle.app.viewmodel.Resourcebundle;
 import lombok.NoArgsConstructor;
 import lombok.extern.java.Log;
 

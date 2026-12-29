@@ -7,9 +7,9 @@ import org.apache.http.HttpResponse;
 import org.apache.http.client.methods.HttpGet;
 import org.springframework.stereotype.Component;
 
+import io.github.astrapi69.bundle.app.enumtype.ActionRestPath;
 import io.github.astrapi69.bundle.app.spring.ApplicationRestPath;
-import io.github.astrapi69.bundlemanagement.enums.ActionRestPath;
-import io.github.astrapi69.bundlemanagement.viewmodel.Country;
+import io.github.astrapi69.bundle.app.viewmodel.Country;
 import lombok.NoArgsConstructor;
 
 @Component

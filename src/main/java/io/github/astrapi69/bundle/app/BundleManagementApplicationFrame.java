@@ -12,7 +12,7 @@ import io.github.astrapi69.bundle.app.panels.dashboard.mainapp.MainDashboardPane
 import io.github.astrapi69.bundle.app.spring.rest.BundleApplicationsRestClient;
 import io.github.astrapi69.bundle.app.spring.rest.BundleNamesRestClient;
 import io.github.astrapi69.bundle.app.spring.rest.ResourceBundlesRestClient;
-import io.github.astrapi69.bundlemanagement.viewmodel.BundleApplication;
+import io.github.astrapi69.bundle.app.viewmodel.BundleApplication;
 import io.github.astrapi69.collection.list.ListFactory;
 import io.github.astrapi69.model.BaseModel;
 import io.github.astrapi69.model.PropertyModel;

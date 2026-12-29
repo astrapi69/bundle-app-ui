@@ -3,7 +3,7 @@ package io.github.astrapi69.bundle.app.panels.dashboard.mainapp;
 import java.util.List;
 
 import io.github.astrapi69.bundle.app.panels.dashboard.ApplicationDashboardBean;
-import io.github.astrapi69.bundlemanagement.viewmodel.BundleApplication;
+import io.github.astrapi69.bundle.app.viewmodel.BundleApplication;
 import io.github.astrapi69.collection.list.ListFactory;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
