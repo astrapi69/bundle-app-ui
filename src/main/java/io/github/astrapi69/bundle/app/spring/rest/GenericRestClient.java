@@ -58,7 +58,6 @@ public abstract class GenericRestClient<T>
 		HttpGet get = new HttpGet(url);
 		HttpResponse response = client.execute(get);
 		Class<T> type = (Class<T>)TypeArgumentsExtensions.getFirstTypeArgument(this.getClass());
-		List<T> all = HttpResponseExtensions.readListEntity(response, type);
 		return HttpResponseExtensions.readListEntity(response, type);
 	}
 }
