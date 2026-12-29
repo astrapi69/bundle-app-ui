@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.logging.Level;
 
 import io.github.astrapi69.bundle.app.spring.rest.LanguageLocalesRestClient;
-import io.github.astrapi69.bundlemanagement.viewmodel.LanguageLocale;
+import io.github.astrapi69.bundle.app.viewmodel.LanguageLocale;
 import io.github.astrapi69.collection.list.ListFactory;
 import io.github.astrapi69.swing.combobox.model.AbstractComboBoxModel;
 import lombok.NoArgsConstructor;

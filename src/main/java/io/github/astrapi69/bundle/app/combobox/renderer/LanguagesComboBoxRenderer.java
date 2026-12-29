@@ -4,7 +4,7 @@ import java.awt.*;
 
 import javax.swing.*;
 
-import io.github.astrapi69.bundlemanagement.viewmodel.Language;
+import io.github.astrapi69.bundle.app.viewmodel.Language;
 
 public class LanguagesComboBoxRenderer extends JLabel implements ListCellRenderer<Language>
 {

@@ -4,7 +4,7 @@ import java.awt.*;
 
 import javax.swing.*;
 
-import io.github.astrapi69.bundlemanagement.viewmodel.BundleName;
+import io.github.astrapi69.bundle.app.viewmodel.BundleName;
 
 public class BundleNamesComboBoxRenderer extends JLabel implements ListCellRenderer<BundleName>
 {

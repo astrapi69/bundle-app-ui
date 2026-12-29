@@ -7,10 +7,10 @@ import java.util.Locale;
 import java.util.Properties;
 import java.util.Set;
 
-import io.github.astrapi69.bundlemanagement.viewmodel.BundleApplication;
-import io.github.astrapi69.bundlemanagement.viewmodel.BundleName;
-import io.github.astrapi69.bundlemanagement.viewmodel.LanguageLocale;
-import io.github.astrapi69.bundlemanagement.viewmodel.Resourcebundle;
+import io.github.astrapi69.bundle.app.viewmodel.BundleApplication;
+import io.github.astrapi69.bundle.app.viewmodel.BundleName;
+import io.github.astrapi69.bundle.app.viewmodel.LanguageLocale;
+import io.github.astrapi69.bundle.app.viewmodel.Resourcebundle;
 import io.github.astrapi69.collection.pair.KeyValuePair;
 import io.github.astrapi69.collection.pair.Triple;
 import lombok.AccessLevel;

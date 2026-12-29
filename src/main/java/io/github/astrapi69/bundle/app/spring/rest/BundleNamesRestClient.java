@@ -8,10 +8,10 @@ import org.apache.http.client.methods.HttpPost;
 import org.apache.http.entity.StringEntity;
 import org.springframework.stereotype.Component;
 
+import io.github.astrapi69.bundle.app.enumtype.ActionRestPath;
+import io.github.astrapi69.bundle.app.enumtype.AppRestPath;
 import io.github.astrapi69.bundle.app.spring.ApplicationRestPath;
-import io.github.astrapi69.bundlemanagement.enums.ActionRestPath;
-import io.github.astrapi69.bundlemanagement.enums.AppRestPath;
-import io.github.astrapi69.bundlemanagement.viewmodel.BundleName;
+import io.github.astrapi69.bundle.app.viewmodel.BundleName;
 import lombok.NoArgsConstructor;
 import lombok.extern.java.Log;
 

@@ -29,7 +29,6 @@ dependencies {
     implementation libs.jobj.compare
     implementation libs.jobj.core
     implementation libs.file.worker
-    implementation libs.bundle.viewmodels
     implementation libs.comparator.extensions
     implementation libs.commons.io
     implementation libs.commons.lang3

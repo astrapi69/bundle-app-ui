@@ -16,9 +16,9 @@ import io.github.astrapi69.bundle.app.combobox.renderer.CountriesComboBoxRendere
 import io.github.astrapi69.bundle.app.combobox.renderer.LanguagesComboBoxRenderer;
 import io.github.astrapi69.bundle.app.panels.dashboard.ApplicationDashboardBean;
 import io.github.astrapi69.bundle.app.spring.rest.LanguageLocalesRestClient;
-import io.github.astrapi69.bundlemanagement.viewmodel.Country;
-import io.github.astrapi69.bundlemanagement.viewmodel.Language;
-import io.github.astrapi69.bundlemanagement.viewmodel.LanguageLocale;
+import io.github.astrapi69.bundle.app.viewmodel.Country;
+import io.github.astrapi69.bundle.app.viewmodel.Language;
+import io.github.astrapi69.bundle.app.viewmodel.LanguageLocale;
 import io.github.astrapi69.model.BaseModel;
 import io.github.astrapi69.model.api.IModel;
 import io.github.astrapi69.swing.base.BasePanel;
