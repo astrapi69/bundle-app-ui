@@ -63,8 +63,7 @@ public enum ActionRestPath
 	public static final String ACTION_FIND_BY = ActionRestPath.ACTION_FIND + "/by";
 	public static final String ACTION_FIND_ALL = ActionRestPath.ACTION_FIND + "/all";
 	public static final String ACTION_FIND_BY_CODE = ActionRestPath.ACTION_FIND_BY + "/code";
-	public static final String ACTION_FIND_BY_LOCALE = ActionRestPath.ACTION_FIND_BY
-		+ "/locale";
+	public static final String ACTION_FIND_BY_LOCALE = ActionRestPath.ACTION_FIND_BY + "/locale";
 	public static final String ACTION_FIND_BY_BUNDLE_NAME = ActionRestPath.ACTION_FIND_BY
 		+ "/bundlename";
 	public static final String ACTION_FIND_ALL_BUNDLE_NAMES = ActionRestPath.ACTION_FIND_ALL
